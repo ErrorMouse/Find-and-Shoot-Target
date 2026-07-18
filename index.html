@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find and Shoot Target</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="fst-playBtn" class="game-btn icon-btn" title="Play">
+        <svg class="curved-text-svg" viewBox="0 0 120 120">
+            <path id="play-text-curve" d="M 15, 60 A 45, 45 0 1, 1 105, 60" fill="transparent" />
+            <text font-size="10" fill="#ffffff" font-weight="400" letter-spacing="1">
+                <textPath href="#play-text-curve" startOffset="50%" text-anchor="middle">PLAY GAME</textPath>
+            </text>
+        </svg>
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <button id="fst-stopBtn" class="game-btn icon-btn hidden" title="Stop">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M6 6h12v12H6z"/></svg>
+    </button>
+
+    <div id="fst-gameContainer" class="hidden">
+        <div class="ui-layer">
+            <div class="score-board">
+                <h1 id="fst-gameTitle">Find and Shoot Target</h1>
+                <div class="score-text">
+                    Score: <span id="score">0</span>
+                </div>
+                <div class="shots-text">
+                    Shots: <span id="shots">0</span>/10
+                </div>
+            </div>
+            <div id="floating-score-container"></div>
+        </div>
+        
+        <div id="fst-hiddenWorld">
+            <div class="grid-background"></div>
+            <div id="target" class="target">
+                <div class="ring ring-20" data-points="20">
+                    <div class="ring ring-40" data-points="40">
+                        <div class="ring ring-60" data-points="60">
+                            <div class="ring ring-80" data-points="80">
+                                <div class="ring ring-100" data-points="100"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="fst-darknessOverlay" class="darkness-overlay"></div>
+    </div>
+
+    <div id="fst-gameOverModal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modalTitle">Congrats!</h2>
+            <p>Total Score: <span id="finalScore">0</span></p>
+            <div class="modal-buttons">
+                <button id="restartBtn" class="game-btn">Play Again</button>
+                <button id="quitBtn" class="game-btn quit-btn">Quit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
