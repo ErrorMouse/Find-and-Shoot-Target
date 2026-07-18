@@ -1,6 +1,6 @@
 # Find and Shoot Target 🎯
 
-Welcome to **Find and Shoot Target**, a fun, fast-paced minigame built with vanilla HTML, CSS, and JavaScript! Test your reflexes and accuracy by finding a hidden moving target in the dark and shooting it before you run out of ammo.
+Welcome to **Find and Shoot Target**, a fun, fast-paced minigame built with vanilla HTML, CSS and JavaScript! Test your reflexes and accuracy by finding a hidden moving target in the dark and shooting it before you run out of ammo.
 
 ## 🎮 How to Play
 
@@ -33,8 +33,8 @@ The target consists of multiple concentric rings. Hitting closer to the center g
 ## 🛠️ Technologies Used
 
 - **HTML5:** For the structure of the game and UI elements.
-- **CSS3:** For styling, grid background, UI layouts, CSS masking (for the flashlight effect), and keyframe animations.
-- **JavaScript (ES6):** For game logic, mouse tracking, randomized movement algorithms, DOM manipulation, and score calculation.
+- **CSS3:** For styling, grid background, UI layouts, CSS masking (for the flashlight effect) and keyframe animations.
+- **JavaScript (ES6):** For game logic, mouse tracking, randomized movement algorithms, DOM manipulation and score calculation.
 
 ## 🚀 How to Run Locally
 
